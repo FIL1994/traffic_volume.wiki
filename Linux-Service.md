@@ -1,5 +1,3 @@
-> Note: the mongo db must be running first
-
 Move [service file](/FIL1994/traffic_volume/blob/master/traffic_server.service) to ```/etc/systemd/system```.
 
 Add the service
